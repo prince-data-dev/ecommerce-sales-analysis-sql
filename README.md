@@ -9,7 +9,7 @@ This project analyzes sales, customer behavior, and product performance for an E
 * **Data Analysis & Joins:** `INNER JOIN`, `GROUP BY`, `ORDER BY`, `LIMIT`
 * **Aggregate Functions:** `SUM()`, `COUNT()`
 
-## 📊 Key Business Questions Answered
+## 📊 Key Business Questions Aered
 1. **Total Revenue:** Calculated overall store revenue across all orders.
 2. **City-wise Performance:** Identified top-performing cities by order count and total sales.
 3. **Top Customers:** Found the top 3 highest-spending customers.
